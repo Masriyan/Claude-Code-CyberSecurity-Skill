@@ -11,7 +11,7 @@ metadata:
 
 ## Overview
 
-This skill enables Claude to assist with structured incident response operations, digital evidence collection and preservation, forensic timeline analysis, memory forensics, and comprehensive post-incident reporting. It follows NIST SP 800-61 and SANS incident handling methodology.
+Use this skill for structured incident response operations, digital evidence collection and preservation, forensic timeline analysis, memory forensics, and post-incident reporting. It follows NIST SP 800-61 and SANS incident handling methodology.
 
 ---
 

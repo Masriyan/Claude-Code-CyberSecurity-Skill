@@ -11,7 +11,7 @@ metadata:
 
 ## Overview
 
-This skill enables Claude to assist with cloud security assessments across AWS, Azure, and GCP, container security hardening, Infrastructure as Code (IaC) scanning, and Kubernetes cluster security evaluation.
+Use this skill for cloud security assessments across AWS, Azure, and GCP, container security hardening, Infrastructure as Code (IaC) scanning, and Kubernetes cluster security evaluation.
 
 ---
 

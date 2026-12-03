@@ -11,7 +11,7 @@ metadata:
 
 ## Overview
 
-This skill enables Claude to assist with cryptographic security assessments including SSL/TLS configuration auditing, cipher suite analysis, hash algorithm identification, encryption implementation review, key management evaluation, and cryptographic weakness detection.
+Use this skill for cryptographic security assessments including SSL/TLS configuration auditing, cipher suite analysis, hash algorithm identification, encryption implementation review, key management evaluation, and cryptographic weakness detection.
 
 ---
 

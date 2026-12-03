@@ -11,7 +11,7 @@ metadata:
 
 ## Overview
 
-This skill enables Claude to assist with reverse engineering tasks including binary analysis, disassembly, decompilation, firmware reverse engineering, and protocol analysis. Claude will help interpret assembly code, identify patterns, map control flows, and extract meaningful information from binaries.
+Use this skill for reverse engineering tasks including binary analysis, disassembly, decompilation, firmware reverse engineering, and protocol analysis. Claude will help interpret assembly code, identify patterns, map control flows, and extract meaningful information from binaries.
 
 ---
 

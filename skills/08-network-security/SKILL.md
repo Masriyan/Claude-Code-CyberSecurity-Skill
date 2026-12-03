@@ -11,7 +11,7 @@ metadata:
 
 ## Overview
 
-This skill enables Claude to assist with network security operations including traffic analysis, PCAP parsing, IDS/IPS rule creation, firewall configuration review, and network architecture assessment.
+Use this skill for network security operations including traffic analysis, PCAP parsing, IDS/IPS rule creation, firewall configuration review, and network architecture assessment.
 
 ---
 

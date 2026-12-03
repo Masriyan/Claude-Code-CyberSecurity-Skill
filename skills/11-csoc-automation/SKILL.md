@@ -11,7 +11,7 @@ metadata:
 
 ## Overview
 
-This skill enables Claude to assist Cyber Security Operations Center (CSOC) teams with alert triage automation, playbook creation and execution, escalation workflow management, shift handover reports, and SOC metrics tracking. It focuses on operational efficiency and standardized incident handling.
+Use this skill for alert triage automation, playbook creation and execution, escalation workflow management, shift handover reports, and SOC metrics tracking. It focuses on operational efficiency and standardized incident handling.
 
 ---
 
