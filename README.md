@@ -1,7 +1,11 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Claude%20Code-CyberSecurity%20Skills-red?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMxNy41MiAyIDEyIDJ6bTAgMThjLTQuNDEgMC04LTMuNTktOC04czMuNTktOCA4LTggOCAzLjU5IDggOC0zLjU5IDgtOCA4eiIgZmlsbD0id2hpdGUiLz48L3N2Zz4=" alt="Claude Code CyberSecurity Skills"/>
   <br/>
-  <img src="https://img.shields.io/badge/Skills-15-blue?style=flat-square" alt="Skills"/>
+  <img src="https://img.shields.io/badge/Skills-37-blue?style=flat-square" alt="Skills"/>
+  <img src="https://img.shields.io/badge/Core-22-0f766e?style=flat-square" alt="Core skills"/>
+  <img src="https://img.shields.io/badge/Quality%20Reviews-15-7c3aed?style=flat-square" alt="Quality review skills"/>
+  <img src="https://img.shields.io/badge/Validation-7%2F7%20tests%20passing-16a34a?style=flat-square" alt="Validation tests"/>
+  <img src="https://img.shields.io/badge/Metadata-35%2F37%20validated-f59e0b?style=flat-square" alt="Metadata validation"/>
   <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="License"/>
   <img src="https://img.shields.io/badge/Version-1.0.0-orange?style=flat-square" alt="Version"/>
   <img src="https://img.shields.io/badge/Python-3.8%2B-blue?style=flat-square&logo=python" alt="Python"/>
@@ -10,11 +14,19 @@
 
 # 🛡️ Claude Code CyberSecurity Skill Collection
 
-> **A comprehensive collection of 15 Claude Code Skills for cybersecurity professionals** — covering offensive security, defensive operations, reverse engineering, threat hunting, CSOC automation, and more.
+> **37 Claude Code skills** — covering offensive security, defensive operations, reverse engineering, threat hunting, CSOC automation, and more.
 
-Transform Claude Code into your ultimate cybersecurity co-pilot. Each skill provides structured instructions, automation scripts, templates, and examples that enable Claude to assist with real-world security operations.
+Each skill documents a workflow. Some include Python helpers and usage examples.
 
 ---
+
+For scope, evidence, reporting, and remediation verification, start with the [Pentest Quality Playbook](PENTEST-QUALITY.md). The catalog includes 22 core entries aligned by ID and domain with the backup compilation, plus 15 quality review extensions (23–37); two legacy entries are not part of the validated set.
+
+> [!CAUTION]
+> **AI-agent validation is strictly prohibited.** Do not use AI agents or subagents to validate this repository's skills, scripts, or examples. Use manual review and deterministic, non-AI checks instead.
+
+> [!WARNING]
+> **Antivirus and EDR alerts:** Some antivirus and endpoint protection products may flag or quarantine files in this repository because it contains skills and Python scripts related to backdoor development. Do not assume an alert is a false positive. Keep endpoint protection enabled and follow your organization's security procedures when investigating an alert.
 
 ## 🎯 What Are Claude Code Skills?
 
@@ -139,6 +151,28 @@ You can also be **explicit** about which skill to use:
 | 13  | [Cryptographic Analysis](skills/13-crypto-analysis/)      | 🔐 Cryptography    | Cipher identification, SSL/TLS auditing, hash analysis, key strength assessment             |
 | 14  | [Red Team Operations](skills/14-red-team-ops/)            | 🔴 Red Team        | C2 framework setup, lateral movement, persistence mechanisms, social engineering            |
 | 15  | [Blue Team Defense](skills/15-blue-team-defense/)         | 🔵 Blue Team       | System hardening, detection engineering, baseline monitoring, patch management              |
+| 16 | [AI & LLM Security](skills/16-ai-llm-security/SKILL.md) | Core Catalog | review LLM trust boundaries, RAG access, tool permissions, and model provenance |
+| 17 | [Mobile Application Security](skills/17-mobile-security/SKILL.md) | Core Catalog | review Android and iOS artifacts against OWASP MASVS |
+| 18 | [OT / ICS / SCADA Security](skills/18-ot-ics-security/SKILL.md) | Core Catalog | review OT and ICS segmentation, passive telemetry, and IEC 62443 alignment |
+| 19 | [GRC & Compliance](skills/19-grc-compliance/SKILL.md) | Core Catalog | map controls, assess risk, and prepare audit evidence |
+| 20 | [Supply Chain Security](skills/20-supply-chain-security/SKILL.md) | Core Catalog | review SBOMs, dependency risks, build controls, and artifact provenance |
+| 21 | [Threat Intelligence & CTI](skills/21-threat-intelligence/SKILL.md) | Core Catalog | produce threat intelligence, normalize IOCs, and prepare STIX/TAXII sharing |
+| 22 | [Purple Team & Adversary Emulation](skills/22-purple-team/SKILL.md) | Core Catalog | run purple-team tabletop exercises and validate detection coverage offline |
+| 23 | [Telemetry Quality](skills/23-telemetry-quality/SKILL.md) | Quality Review | audit ingestion lag, schema drift, or missing SIEM events |
+| 24 | [Detection Regression](skills/24-detection-regression/SKILL.md) | Quality Review | verify a SIEM or EDR rule change against labeled fixtures |
+| 25 | [Alert Fatigue Review](skills/25-alert-fatigue-review/SKILL.md) | Quality Review | tune noisy detections without losing useful alerts |
+| 26 | [Evidence Integrity](skills/26-evidence-integrity/SKILL.md) | Quality Review | verify hashes and chain of custody for collected artifacts |
+| 27 | [Recovery Readiness](skills/27-recovery-readiness/SKILL.md) | Quality Review | validate backups, restore drills, RTO, or RPO |
+| 28 | [Identity Access Review](skills/28-identity-access-review/SKILL.md) | Quality Review | review stale IAM roles, access recertification, or privilege drift |
+| 29 | [Secret Rotation Review](skills/29-secret-rotation-review/SKILL.md) | Quality Review | plan credential rotation and verify dependent services migrate safely |
+| 30 | [Patch Verification](skills/30-patch-verification/SKILL.md) | Quality Review | verify remediation or close a vulnerability ticket after deployment |
+| 31 | [SBOM Reconciliation](skills/31-sbom-reconciliation/SKILL.md) | Quality Review | reconcile SBOM inventory against shipped releases and lockfiles |
+| 32 | [CI Control Review](skills/32-ci-control-review/SKILL.md) | Quality Review | review CI/CD pipeline permissions, release approvals, and provenance policy |
+| 33 | [Cloud Drift Review](skills/33-cloud-drift-review/SKILL.md) | Quality Review | compare cloud deployment exports against approved IaC or baseline |
+| 34 | [Incident Retrospective](skills/34-incident-retrospective/SKILL.md) | Quality Review | turn a resolved incident into a blameless postmortem and tracked improvements |
+| 35 | [Security Exception Review](skills/35-security-exception-review/SKILL.md) | Quality Review | evaluate time-bound risk acceptance and compensating controls |
+| 36 | [Data Retention Audit](skills/36-data-retention-audit/SKILL.md) | Quality Review | compare security log or evidence retention against policy and legal holds |
+| 37 | [AI Agent Control Review](skills/37-ai-agent-control-review/SKILL.md) | Quality Review | review defensive AI tool permissions, human approvals, and data boundaries |
 
 ---
 
@@ -214,7 +248,7 @@ You can also **explicitly reference a skill** by name:
 > Use the csoc-automation skill to create a phishing incident playbook
 ```
 
-> 📖 See [INSTALL.md](INSTALL.md) for detailed installation instructions and [USAGE.md](USAGE.md) for comprehensive usage examples.
+> 📖 See [INSTALL.md](INSTALL.md) for detailed installation instructions and [USAGE.md](USAGE.md) for usage examples.
 
 ---
 
@@ -251,7 +285,9 @@ Claude-Code-CyberSecurity-Skill/
     ├── 12-log-analysis/               # Log Analysis & SIEM
     ├── 13-crypto-analysis/            # Crypto Analysis
     ├── 14-red-team-ops/               # Red Team Operations
-    └── 15-blue-team-defense/          # Blue Team Defense
+    ├── 15-blue-team-defense/          # Blue Team Defense
+    ├── 16–22                         # Core catalog domains (see catalog above)
+    └── 23–37                         # Quality review skills (see catalog above)
 ```
 
 ---
