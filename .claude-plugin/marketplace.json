@@ -1,0 +1,11 @@
+{
+  "name": "cybersecurity-skills",
+  "owner": { "name": "Masriyan" },
+  "plugins": [
+    {
+      "name": "defensive-security-review",
+      "source": "./plugins/defensive-security-review",
+      "description": "Offline security reviews, evidence handling, detection validation, and remediation verification."
+    }
+  ]
+}
