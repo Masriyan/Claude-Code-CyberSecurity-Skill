@@ -108,6 +108,8 @@ tags: [cybersecurity, threat-hunting, ioc] # Additional matching keywords
 
 ## Pentest quality workflow
 
+![Assessment workflow: scope, offline review, evidence, report, and remediation verification.](images/pentest-workflow.svg)
+
 Use the [Pentest Quality Playbook](PENTEST-QUALITY.md) for Rules of Engagement, offline evidence review, report QA, and remediation verification. The [catalog](README.md) lists all 39 skills: 22 core skills (01–22) and 17 quality-review extensions (23–39). Skills 16–39 are instruction-only and make up the 24-skill curated plugin; the standalone install covers 37 metadata-valid skills. See [INSTALL.md](INSTALL.md) for both options.
 
 ## Using Individual Skills

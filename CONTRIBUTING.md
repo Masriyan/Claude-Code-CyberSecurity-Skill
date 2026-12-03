@@ -144,6 +144,13 @@ The validator checks frontmatter, not skill behavior. The legacy `03-exploit-dev
 
 ## Pull Request Process
 
+```mermaid
+flowchart LR
+    A[Make a focused change] --> B[Update relevant docs]
+    B --> C[Run deterministic checks]
+    C --> D[Open PR with change and test notes]
+```
+
 1. Ensure your code follows the coding standards above
 2. Update relevant documentation (SKILL.md, examples)
 3. Test all scripts for syntax errors

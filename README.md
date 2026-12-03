@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="images/image.png" alt="Claude Code Cybersecurity Skill Collection" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Claude%20Code-CyberSecurity%20Skills-red?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMxNy41MiAyIDEyIDJ6bTAgMThjLTQuNDEgMC04LTMuNTktOC04czMuNTktOCA4LTggOCAzLjU5IDggOC0zLjU5IDgtOCA4eiIgZmlsbD0id2hpdGUiLz48L3N2Zz4=" alt="Claude Code CyberSecurity Skills"/>
   <br/>
   <img src="https://img.shields.io/badge/Skills-39-blue?style=flat-square" alt="Skills"/>
@@ -133,6 +137,8 @@ You can also be **explicit** about which skill to use:
 ---
 
 ## 📋 Skill Collection Overview
+
+![Catalog composition: 22 core skills and 17 quality reviews; 37 of 39 pass metadata validation, and 24 are bundled in the curated plugin.](images/skill-catalog.svg)
 
 |  #  | Skill                                                     | Domain             | Description                                                                                 |
 | :-: | --------------------------------------------------------- | ------------------ | ------------------------------------------------------------------------------------------- |

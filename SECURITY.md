@@ -19,6 +19,15 @@ Instead, please report it responsibly by:
 1. **Email**: Send details to the repository maintainer via GitHub private messaging
 2. **GitHub Security Advisories**: Use [GitHub's private vulnerability reporting](https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill/security/advisories/new)
 
+```mermaid
+flowchart TD
+    A[Identify a suspected vulnerability] --> B[Redact sensitive evidence]
+    B --> C[Report privately to the maintainers]
+    C --> D[Acknowledgment within 48 hours]
+    D --> E[Initial assessment within 7 days]
+    E -->|Critical issue| F[Fix release within 30 days]
+```
+
 ### What to Include
 
 - Description of the vulnerability

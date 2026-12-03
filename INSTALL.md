@@ -66,6 +66,16 @@ python -m pip install PyYAML
 
 ## Step 3: Install Skills into Claude Code
 
+```mermaid
+flowchart TD
+    A[Choose an installation method] --> B[Standalone skill files]
+    A --> C[Curated plugin: 24 skills]
+    B --> D[Claude Code: project or global skills directory]
+    C --> E[Claude Code or Codex: local marketplace]
+    D --> F[Check installed files and metadata]
+    E --> G[Check plugin inventory in the client]
+```
+
 ### Understanding Skill Locations
 
 Claude Code looks for skills in **two directories** (checked in this order):

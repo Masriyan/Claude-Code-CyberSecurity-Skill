@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "defensive-security-review",
+  "version": "1.0.0",
+  "description": "Offline security reviews, evidence handling, detection validation, and remediation verification.",
+  "license": "MIT"
+}

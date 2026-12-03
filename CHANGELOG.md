@@ -16,6 +16,16 @@ The local catalog now contains 39 skills: 22 core skills and 17 quality-review e
 - Added a curated Claude Code and Codex plugin with the instruction-only skills 16–39.
 - Added catalog coverage, offline validation tests, and Python cache exclusions.
 
+### Catalog growth
+
+```mermaid
+flowchart LR
+    A[1.0.0: 15 skills] -->|7 reconstructed core entries| B[22 core skills]
+    B -->|17 quality-review extensions| C[Unreleased: 39 skills]
+```
+
+The middle step is the scope of the backup catalog, not a published release.
+
 ## [1.0.0] — 2024-12-01
 
 ### 🎉 Initial Release
