@@ -123,6 +123,11 @@ The validator checks frontmatter, not skill behavior. The legacy `03-exploit-dev
 
 ### Markdown
 
+- Put the task, required inputs, and expected output before background material.
+- Replace vague claims with a concrete check or an example. State what missing evidence prevents you from concluding.
+- Keep instructions in one place and link to them from other documents. Do not repeat the overview in the workflow.
+- Before submitting, check that local links resolve and that examples match the documented CLI and file paths.
+
 - Use proper heading hierarchy (`#`, `##`, `###`)
 - Include a table of contents for files > 100 lines
 - Use code fences with language tags (` ```python `, ` ```bash `)

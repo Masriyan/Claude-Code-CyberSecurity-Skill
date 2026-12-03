@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [Unreleased]
+
+The local catalog now contains 39 skills: 22 core skills and 17 quality-review extensions. The standalone install covers 37 metadata-valid skills; the curated plugin contains 24 instruction-only skills.
+
+- Aligned core skill IDs 01–22 with the backup catalog, including seven reconstructed domain skills (16–22).
+- Added 17 quality review skills (23–39), including Threat Model Review and Security Report QA, plus a pentest assessment quality playbook.
+- Added a curated Claude Code and Codex plugin with the instruction-only skills 16–39.
+- Added catalog coverage, offline validation tests, and Python cache exclusions.
+
 ## [1.0.0] — 2024-12-01
 
 ### 🎉 Initial Release

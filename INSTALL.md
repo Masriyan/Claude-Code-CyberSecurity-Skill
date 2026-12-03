@@ -1,6 +1,6 @@
 # 📦 Installation Guide
 
-> Complete installation instructions for the **Claude Code CyberSecurity Skill Collection**.
+> The catalog contains 39 skills: 22 core skills (01–22) and 17 quality-review extensions (23–39). Install 37 metadata-valid skills as standalone files, or choose the 24-skill curated plugin (16–39).
 
 ---
 
@@ -77,16 +77,21 @@ Claude Code looks for skills in **two directories** (checked in this order):
 
 > **How it works**: When you start a Claude Code session, it scans these directories for folders containing `SKILL.md` files. Claude reads the **YAML frontmatter** (name, description, tags) to understand what each skill does, and activates the relevant skill when your prompt matches its domain.
 
-### Option A: Install All Skills Globally (Recommended)
+### Option A: Install Validated Skills Globally
 
 ```bash
 # Create the Claude Code skills directory
 mkdir -p ~/.claude/skills
 
-# Copy all 15 skills
-cp -r skills/* ~/.claude/skills/
+# Copy the validated set (37 of 39 skill folders)
+for skill in skills/*/; do
+  case "${skill%/}" in
+    skills/03-exploit-development|skills/14-red-team-ops) continue ;;
+  esac
+  cp -r "$skill" ~/.claude/skills/
+done
 
-# Verify: you should see 15 skill directories
+# Inspect installed skill folders
 ls ~/.claude/skills/
 ```
 
@@ -104,7 +109,12 @@ cp -r skills/11-csoc-automation/ ~/.claude/skills/
 # Skills will only be available when Claude Code is opened in this project
 cd /path/to/your/project
 mkdir -p .claude/skills
-cp -r /path/to/Claude-Code-CyberSecurity-Skill/skills/* .claude/skills/
+for skill in /path/to/Claude-Code-CyberSecurity-Skill/skills/*/; do
+  case "$(basename "$skill")" in
+    03-exploit-development|14-red-team-ops) continue ;;
+  esac
+  cp -r "$skill" .claude/skills/
+done
 ```
 
 ### Option D: Symlink (Development / Contributing)
@@ -113,22 +123,26 @@ For contributors who want to test changes in real-time:
 
 ```bash
 # Changes to the repo automatically apply to Claude Code
-ln -s "$(pwd)/skills/"* ~/.claude/skills/
+ln -s "$(pwd)/skills/39-security-report-qa" ~/.claude/skills/
 ```
 
 ---
+
+### Option E: Curated plugin (Claude Code and Codex)
+
+The `defensive-security-review` plugin bundles the 24 instruction-only skills numbered 16–39. It does not ship legacy helpers, hooks, or MCP servers. From the repository root, use the Claude Code commands `/plugin marketplace add .` and `/plugin install defensive-security-review@cybersecurity-skills`. For Codex, add the local marketplace with `codex plugin marketplace add .` and install the plugin from the local source in the Plugins Directory. These are installation instructions, not a claim that the clients were smoke-tested.
 
 ## Step 4: Verify Installation
 
 ### Check Skill Files Are in Place
 
 ```bash
-# List installed skills — you should see 15 directories
+# List installed skills (may include unrelated skills)
 ls -la ~/.claude/skills/
 
 # Verify each skill has a SKILL.md file
 find ~/.claude/skills/ -name "SKILL.md" | wc -l
-# Should output: 15
+# A clean install of Option A contains 37 skill files.
 
 # Validate a selected installed skill from the repository root
 python scripts/validate_skills.py ~/.claude/skills/06-threat-hunting/SKILL.md
@@ -320,27 +334,16 @@ To update to the latest version:
 cd Claude-Code-CyberSecurity-Skill
 git pull origin main
 
-# Reinstall skills
-cp -r skills/* ~/.claude/skills/
+# Reinstall using the filtered copy loop in Option A.
 ```
 
 ---
 
 ## Uninstalling
 
-```bash
-# Remove all skills
-rm -rf ~/.claude/skills/01-recon-osint/
-rm -rf ~/.claude/skills/02-vulnerability-scanner/
-# ... (repeat for each skill)
+For standalone installs, remove only the skill directories you copied or linked. Use the [catalog](README.md) to identify exact names, and check the install location (`~/.claude/skills/` or the project's `.claude/skills/`). Avoid deleting by numeric prefix, which can also match skills from other collections.
 
-# Or remove all at once
-rm -rf ~/.claude/skills/[0-1][0-9]-*/
-
-# Remove the repository
-cd ..
-rm -rf Claude-Code-CyberSecurity-Skill
-```
+For plugin installs, uninstall `defensive-security-review` from the client that installed it. Standalone copies are managed separately.
 
 ---
 

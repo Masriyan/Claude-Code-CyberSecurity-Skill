@@ -1,12 +1,13 @@
 # 📖 Usage Guide
 
-> Comprehensive usage guide for the **Claude Code CyberSecurity Skill Collection**.
+> Skill selection, example prompts, and standalone helper usage.
 
 ---
 
 ## Table of Contents
 
-- [How Skills Work](#how-skills-work)
+- [How Skills Work](#how-skills-work-with-claude-code)
+- [Pentest quality workflow](#pentest-quality-workflow)
 - [Using Individual Skills](#using-individual-skills)
 - [Chaining Skills Together](#chaining-skills-together)
 - [Workflow Examples](#workflow-examples)
@@ -104,6 +105,10 @@ tags: [cybersecurity, threat-hunting, ioc] # Additional matching keywords
 5. **Customize skills** — Edit `SKILL.md` to adjust procedures for your organization's workflow
 
 ---
+
+## Pentest quality workflow
+
+Use the [Pentest Quality Playbook](PENTEST-QUALITY.md) for Rules of Engagement, offline evidence review, report QA, and remediation verification. The [catalog](README.md) lists all 39 skills: 22 core skills (01–22) and 17 quality-review extensions (23–39). Skills 16–39 are instruction-only and make up the 24-skill curated plugin; the standalone install covers 37 metadata-valid skills. See [INSTALL.md](INSTALL.md) for both options.
 
 ## Using Individual Skills
 
@@ -360,7 +365,7 @@ python skills/15-blue-team-defense/scripts/detection_rule_generator.py --techniq
 
 ## Chaining Skills Together
 
-Skills can be combined for comprehensive security operations:
+Choose skills based on the evidence and deliverable:
 
 ### Full Penetration Test Workflow
 

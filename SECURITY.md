@@ -6,6 +6,10 @@
 | ------- | --------- |
 | 1.0.x   | ✅ Yes    |
 
+## Handling assessment evidence
+
+Use approved working copies and redact credentials and customer data before sharing findings. Store originals separately and record collection scope and access restrictions. See the [Pentest Quality Playbook](PENTEST-QUALITY.md).
+
 ## Reporting a Vulnerability
 
 If you discover a security vulnerability within this project, **please do NOT open a public issue**.

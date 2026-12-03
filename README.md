@@ -1,11 +1,11 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Claude%20Code-CyberSecurity%20Skills-red?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMxNy41MiAyIDEyIDJ6bTAgMThjLTQuNDEgMC04LTMuNTktOC04czMuNTktOCA4LTggOCAzLjU5IDggOC0zLjU5IDgtOCA4eiIgZmlsbD0id2hpdGUiLz48L3N2Zz4=" alt="Claude Code CyberSecurity Skills"/>
   <br/>
-  <img src="https://img.shields.io/badge/Skills-37-blue?style=flat-square" alt="Skills"/>
+  <img src="https://img.shields.io/badge/Skills-39-blue?style=flat-square" alt="Skills"/>
   <img src="https://img.shields.io/badge/Core-22-0f766e?style=flat-square" alt="Core skills"/>
-  <img src="https://img.shields.io/badge/Quality%20Reviews-15-7c3aed?style=flat-square" alt="Quality review skills"/>
-  <img src="https://img.shields.io/badge/Validation-7%2F7%20tests%20passing-16a34a?style=flat-square" alt="Validation tests"/>
-  <img src="https://img.shields.io/badge/Metadata-35%2F37%20validated-f59e0b?style=flat-square" alt="Metadata validation"/>
+  <img src="https://img.shields.io/badge/Quality%20Reviews-17-7c3aed?style=flat-square" alt="Quality review skills"/>
+  <img src="https://img.shields.io/badge/Validation-8%2F8%20tests%20passing-16a34a?style=flat-square" alt="Validation tests"/>
+  <img src="https://img.shields.io/badge/Metadata-37%2F39%20validated-f59e0b?style=flat-square" alt="Metadata validation"/>
   <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="License"/>
   <img src="https://img.shields.io/badge/Version-1.0.0-orange?style=flat-square" alt="Version"/>
   <img src="https://img.shields.io/badge/Python-3.8%2B-blue?style=flat-square&logo=python" alt="Python"/>
@@ -14,13 +14,13 @@
 
 # 🛡️ Claude Code CyberSecurity Skill Collection
 
-> **37 Claude Code skills** — covering offensive security, defensive operations, reverse engineering, threat hunting, CSOC automation, and more.
+> **39 Claude Code skills:** 22 core skills (01–22) and 17 quality-review extensions (23–39). The standalone install covers 37 metadata-valid skills; the curated Claude Code and Codex plugin bundles 24 instruction-only skills (16–39).
 
 Each skill documents a workflow. Some include Python helpers and usage examples.
 
 ---
 
-For scope, evidence, reporting, and remediation verification, start with the [Pentest Quality Playbook](PENTEST-QUALITY.md). The catalog includes 22 core entries aligned by ID and domain with the backup compilation, plus 15 quality review extensions (23–37); two legacy entries are not part of the validated set.
+For scope, evidence, reporting, and remediation verification, start with the [Pentest Quality Playbook](PENTEST-QUALITY.md). The catalog includes 22 core entries aligned by ID and domain with the backup compilation, plus 17 quality review extensions (23–39); two legacy entries are not part of the validated set.
 
 > [!CAUTION]
 > **AI-agent validation is strictly prohibited.** Do not use AI agents or subagents to validate this repository's skills, scripts, or examples. Use manual review and deterministic, non-AI checks instead.
@@ -173,6 +173,8 @@ You can also be **explicit** about which skill to use:
 | 35 | [Security Exception Review](skills/35-security-exception-review/SKILL.md) | Quality Review | evaluate time-bound risk acceptance and compensating controls |
 | 36 | [Data Retention Audit](skills/36-data-retention-audit/SKILL.md) | Quality Review | compare security log or evidence retention against policy and legal holds |
 | 37 | [AI Agent Control Review](skills/37-ai-agent-control-review/SKILL.md) | Quality Review | review defensive AI tool permissions, human approvals, and data boundaries |
+| 38 | [Threat Model Review](skills/38-threat-model-review/SKILL.md) | Quality Review | Review trust boundaries and control ownership before implementation |
+| 39 | [Security Report QA](skills/39-security-report-qa/SKILL.md) | Quality Review | Check scope, evidence, severity, and closure claims before delivery |
 
 ---
 
@@ -194,18 +196,7 @@ Claude Code looks for skills in **two locations** (in order of priority):
 | **Project-level** | Current project only | `<your-project>/.claude/skills/` |
 | **Global**        | All projects         | `~/.claude/skills/`              |
 
-```bash
-# Option A: Install globally (available everywhere)
-mkdir -p ~/.claude/skills
-cp -r skills/* ~/.claude/skills/
-
-# Option B: Install into a specific project
-mkdir -p /path/to/your/project/.claude/skills
-cp -r skills/* /path/to/your/project/.claude/skills/
-
-# Option C: Symlink for development (changes auto-apply)
-ln -s "$(pwd)/skills/"* ~/.claude/skills/
-```
+See [INSTALL.md](INSTALL.md#step-3-install-skills-into-claude-code) for the validated set or the curated Claude Code and Codex plugin.
 
 ### 3. Start Using with Claude Code
 
@@ -287,7 +278,7 @@ Claude-Code-CyberSecurity-Skill/
     ├── 14-red-team-ops/               # Red Team Operations
     ├── 15-blue-team-defense/          # Blue Team Defense
     ├── 16–22                         # Core catalog domains (see catalog above)
-    └── 23–37                         # Quality review skills (see catalog above)
+    └── 23–39                         # Quality review skills (see catalog above)
 ```
 
 ---
